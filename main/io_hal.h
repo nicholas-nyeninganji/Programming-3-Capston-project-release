@@ -23,7 +23,7 @@
  ******************************************************************************/
 #define ROWS  4
 #define COLS  4
-#define RED   10
+#define RED   3
 #define GREEN 11
 #define BLUE  12
 

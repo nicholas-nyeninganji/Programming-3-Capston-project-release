@@ -18,6 +18,13 @@ ESP-IDF (**v5.1.6**, legacy I2C driver) capstone project using an **ESP32-S3-Dev
   * **Columns:** GPIO 15, 16, 17, 18 (inputs with internal pull-ups)
 * **RGB LED:** `RED`, `GREEN`, `BLUE` pins configured as outputs with internal pull-ups (`LED_ON = 1`, `LED_OFF = 0`)
 
+## Demo & Hardware Setup
+
+### Wiring & Breadboard
+![Hardware Setup](Readme_material/Photo/IMG_4573.png)
+
+### Project Demo
+
 ## How to Build and Flash
 
 Set the target and build/flash with `idf.py` (ESP-IDF v5.1.6):
