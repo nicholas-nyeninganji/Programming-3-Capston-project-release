@@ -3,7 +3,9 @@
 - @Target: ESP32-S3-DevKitC-1-N8R2
 - @Course:      Programming 3 — Capstone Project
 - 
-- @Description:
+- @Description: drivers for the two devices on the ESP32-S3's shared I²C bus (SDA: GPIO 38, SCL: GPIO 37).
+  It sets up the bus as master, drives an LCD1602 display in 4-bit mode through a PCF8574 backpack, and wakes and reads an MPU-6050, converting its raw data into acceleration (g), rotation (°/s) and temperature (°C).
+  The LCD sits on the 5 V side of a 2N7000 level shifter, and the MPU-6050 on the 3.3 V side.
 - 
 - Shared I2C bus (GPIO 38 SDA / GPIO 37 SCL), legacy driver (ESP-IDF 5.1.x):
 -   - LCD1602 + PCF8574 backpack (5 V side of the 2N7000 level shifter)

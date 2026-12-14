@@ -3,7 +3,7 @@
  * @Target: ESP32-S3-DevKitC-1-N8R2
  * @Course:      Programming 3 — Capstone Project
  * 
- * @Description:
+ * @Description:Declaration of prototypes, inclusion of needed libraries and defintining addresses for i2c to work
  * 
  * REQUIRED ESP32S3 COMPONENTS & SETUP:
  *   - MPU-6050

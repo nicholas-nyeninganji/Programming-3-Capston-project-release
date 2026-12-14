@@ -3,7 +3,7 @@
 - @Target: ESP32-S3-DevKitC-1-N8R2
 - @Course:      Programming 3 — Capstone Project
 - 
-- @Description:
+- @Description: Contains setup on Macros states, led pinouts,definition on the rgb led states as well as definition on pullup config and input and output on pins
 - 
 - REQUIRED ESP32S3 COMPONENTS & SETUP:
 -   - MPU-6050
