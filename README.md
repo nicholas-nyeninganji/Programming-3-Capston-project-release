@@ -24,6 +24,7 @@ ESP-IDF (**v5.1.6**, legacy I2C driver) capstone project using an **ESP32-S3-Dev
 ![Hardware Setup](Readme_material/Photo/IMG_4573.png)
 
 ### Project Demo
+[![Watch the demo](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/NIS1KOsZAuA)
 
 ## How to Build and Flash
 
