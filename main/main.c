@@ -21,7 +21,6 @@ char password[] = "1234";
 char YourInput[16];
 int inputindex = 0;
 
-
 #define IDLE_PRINT_LOOPS  25      // ~1 s of idle loops between "System running..." prints
 #define CLEARED_MS        1000    // "Cleared!" message time
 #define DENIED_MS         2000    // red LED / "Access Denied!" time
